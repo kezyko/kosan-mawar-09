@@ -1,0 +1,1310 @@
+{
+  "meta": {
+    "id": "kosan-mawar-09",
+    "title": "Kosan Mawar Kamar 09",
+    "subtitle": "Jangan Buka Pintu Jam 03:00 WIB",
+    "genre": "Found-Phone AU Horor Lokal Modern",
+    "platform": "iPhone OS Simulation + 2D Minigames",
+    "version": "3.3.0",
+    "language": "id-ID",
+    "estimatedDuration": "45-60 menit",
+    "startNode": "n_101_intro_laci"
+  },
+  "initialState": {
+    "time": "21:15",
+    "battery": 38,
+    "stats": {
+      "sanity": 100,
+      "trust_riko": 0,
+      "trust_sari": 0,
+      "trust_dinda": 0,
+      "suspicion_bukos": 0,
+      "clues_found": 0
+    },
+    "flags": {
+      "checked_calendar": false,
+      "checked_reminders": false,
+      "replied_group_b1": false,
+      "replied_riko_b1": false,
+      "replied_sari_b1": false,
+      "told_bukos_about_phone": false,
+      "mg1_photo_solved": false,
+      "mg2_audio_solved": false,
+      "mg3_denah_solved": false,
+      "mg4_qte_survived": false,
+      "unlocked_notes": false,
+      "read_deleted_notes": false,
+      "read_gmail_arsip": false,
+      "read_safari_ritual": false,
+      "found_photo_jimat": false,
+      "ally_riko": false,
+      "ally_sari": false
+    },
+    "unlockedApps": [
+      "messages",
+      "calendar",
+      "reminders",
+      "photos"
+    ],
+    "passcodes": {
+      "notes": "1409",
+      "seal_deleted": "7709",
+      "ritual_box": "9809"
+    }
+  },
+  "characters": {
+    "player": {
+      "name": "Kamu",
+      "color": "#007AFF",
+      "avatar": null
+    },
+    "dinda": {
+      "name": "Dinda (Penghuni Lama)",
+      "color": "#E11D48",
+      "avatar": "assets/images/avatars/avatar_dinda.png"
+    },
+    "riko": {
+      "name": "Riko - Kamar 08",
+      "color": "#059669",
+      "avatar": "assets/images/avatars/avatar_riko.png"
+    },
+    "sari": {
+      "name": "Mbak Sari - Kamar 05",
+      "color": "#D97706",
+      "avatar": "assets/images/avatars/avatar_sari.png"
+    },
+    "bu_kos": {
+      "name": "Bu Ratna (Bu Kos)",
+      "color": "#7C3AED",
+      "avatar": "assets/images/avatars/avatar_bu_ratna.png"
+    },
+    "unknown": {
+      "name": "+62 813-0009-0909",
+      "color": "#111827",
+      "textColor": "#DC2626",
+      "avatar": "assets/images/avatars/avatar_unknown.png"
+    },
+    "system": {
+      "name": "iOS System",
+      "color": "#6B7280",
+      "avatar": null
+    }
+  },
+  "minigames": {
+    "mg_photo_puzzle": {
+      "id": "mg_photo_puzzle",
+      "title": "Foto Robek",
+      "act": 1,
+      "type": "sliding_puzzle_2d",
+      "gridSize": 3,
+      "image": "assets/images/clues/photo_kamarmandi.png",
+      "sfx": "assets/audio/sfx_puzzle_slide.mp3",
+      "rewardClue": "1409"
+    },
+    "mg_audio_tuner": {
+      "id": "mg_audio_tuner",
+      "title": "Voice Memo Tuner",
+      "act": 2,
+      "type": "frequency_tuner_2d",
+      "targetHz": 98.9,
+      "toleranceHz": 1.2,
+      "durationSec": 25,
+      "audio": "assets/audio/tts_voicememo_dinda.mp3",
+      "sfx": "assets/audio/sfx_radio_static.mp3"
+    },
+    "mg_cctv_sliding": {
+      "id": "mg_cctv_sliding",
+      "title": "Denah Lantai 2",
+      "act": 3,
+      "type": "sliding_block_2d",
+      "gridWidth": 5,
+      "gridHeight": 5,
+      "image": "assets/images/minigames/denah_lantai2.png",
+      "sfx": "assets/audio/sfx_puzzle_slide.mp3"
+    },
+    "mg_qte_seal": {
+      "id": "mg_qte_seal",
+      "title": "Tahan Pintu",
+      "act": 4,
+      "type": "qte_sequence_2d",
+      "timeLimitSec": 14,
+      "requiredCode": "7709",
+      "steps": [
+        "TAHAN_KUNCI",
+        "INPUT_KODE_7709",
+        "TOLAK_PANGGILAN"
+      ],
+      "sfx": "assets/audio/sfx_ringtone_horror_slow.mp3"
+    }
+  },
+  "appsData": {
+    "calendar": {
+      "events": [
+        {
+          "date": "2019-09-14",
+          "time": "03:00",
+          "title": "Pemeriksaan Kamar 09 — Rina",
+          "status": "SELESAI"
+        },
+        {
+          "date": "2021-09-14",
+          "time": "03:00",
+          "title": "Pemeriksaan Kamar 09 — Nadya",
+          "status": "SELESAI"
+        },
+        {
+          "date": "2023-09-14",
+          "time": "03:00",
+          "title": "Pemeriksaan Kamar 09 — Maya",
+          "status": "SELESAI"
+        },
+        {
+          "date": "2025-09-14",
+          "time": "03:00",
+          "title": "Pemeriksaan Kamar 09 — Dinda",
+          "status": "TERTUNDA / KABUR"
+        },
+        {
+          "date": "TONIGHT",
+          "time": "03:00",
+          "title": "Pemeriksaan Kamar 09 — PENGHUNI BARU (KAMU)",
+          "status": "TERJADWAL"
+        }
+      ]
+    },
+    "reminders": {
+      "items": [
+        {
+          "time": "01:45 WIB",
+          "title": "Kalau bau melati kecium, jangan ngintip lewat lubang kunci.",
+          "repeat": "Setiap Malam",
+          "priority": "high"
+        },
+        {
+          "time": "03:00 WIB",
+          "title": "JANGAN BUKA PINTU. JANGAN NOLEH KE CERMIN.",
+          "repeat": "Setiap Malam",
+          "priority": "high"
+        },
+        {
+          "time": "03:10 WIB",
+          "title": "Cek kolong kasur & belakang lemari kalau ada suara kayu digeser.",
+          "repeat": "Sekali",
+          "priority": "medium"
+        }
+      ]
+    },
+    "photos": [
+      {
+        "id": "photo_lorong",
+        "title": "IMG_0901.JPG",
+        "timestamp": "Kemarin, 02:51 WIB",
+        "image": "assets/images/clues/photo_lorong.png",
+        "caption": "Lorong lantai 2 mati lampu. Di depan pintu Kamar 09 ada siluet cewek berdiri ngebelakangin kamera."
+      },
+      {
+        "id": "photo_kamarmandi",
+        "title": "IMG_0902.JPG",
+        "timestamp": "Kemarin, 02:55 WIB",
+        "image": "assets/images/clues/photo_kamarmandi.png",
+        "caption": "Cermin kamar mandi berembun dengan tulisan angka terbalik: 1409."
+      },
+      {
+        "id": "photo_jimat",
+        "title": "IMG_0903.JPG",
+        "timestamp": "Kemarin, 03:04 WIB",
+        "image": "assets/images/clues/photo_jimat.png",
+        "caption": "Bungkusan kain kafan kecil, jarum karatan, sama melati kering di kolong kasur."
+      },
+      {
+        "id": "photo_dinda_last",
+        "title": "IMG_0904.JPG",
+        "timestamp": "Kemarin, 03:11 WIB",
+        "image": "assets/images/clues/photo_dinda_last.png",
+        "caption": "Selfie terakhir Dinda. Di cermin belakang ada tangan pucat nyentuh bahunya."
+      }
+    ],
+    "notesRecentlyDeleted": [
+      {
+        "id": "del_note_1",
+        "title": "Belanja & Kode Pengaman",
+        "deletedAgo": "Dihapus 1 hari lalu",
+        "body": "- Indomie goreng 5 & kopi item\n- Gembok selot tambahan (kunci dari Bu Kos kayaknya ada duplikatnya!)\n- Kode Segel MDM Kamar 09 (kalo nomor asing nelpon): 7709\n- Garam kasar (kata Mbak Sari taburin di ambang pintu)"
+      },
+      {
+        "id": "del_note_2",
+        "title": "JANGAN PERCAYA BU RATNA",
+        "deletedAgo": "Dihapus 18 jam lalu",
+        "body": "Gue denger Bu Ratna ngomong sendiri di depan pintu Kamar 09 jam 2 pagi kemaren: 'Bentar lagi ada anak baru yang mau gantiin.' HP ini sengaja gue tinggal di laci biar ada yang nemu."
+      }
+    ],
+    "voiceMemos": [
+      {
+        "id": "vm_dinda_01",
+        "title": "Kamar 09 - 02.41 WIB",
+        "duration": "00:47",
+        "timestamp": "Kemarin, 02:41 WIB",
+        "audio": "assets/audio/tts_voicememo_dinda.mp3",
+        "rawTranscript": "[KRESEK STATIS BERAT]... jangan... [DESIS]... lemari... kode... [TERPUTUS]",
+        "cleanTranscript": "[Napas terengah-engah, bunyi kayu lemari digeser]\n\"Oke... gue rekam ini cepet. Di belakang lemari baju, di bawah ubin retak ada kotak kayu pake gembok 4 angka. Kodenya tahun dia meninggal + nomor kamar: 9809.\"\n[TOK. TOK. TOK.]\n\"Anjir... dia udah di depan pintu. Gue harus cabut sekarang!\""
+      }
+    ],
+    "groupChatHistory": [
+      {
+        "sender": "riko",
+        "time": "20:42",
+        "text": "Guys ada yg liat kurir paket gak? Katanya udah ditaro di rak depan"
+      },
+      {
+        "sender": "sari",
+        "time": "20:50",
+        "text": "Udah gue taro meja ruang tamu tuh Ko, sekalian gue mau siap2 berangkat shift malem RS"
+      },
+      {
+        "sender": "bu_kos",
+        "time": "21:05",
+        "text": "Anak-anak, malam ini Kamar 09 sudah ada penghuni baru ya. Tolong saling jaga ketenangan, jam malam tetap berlaku."
+      }
+    ],
+    "gmail": [
+      {
+        "id": "mail_tagihan",
+        "from": "ratna.kosmawar@gmail.com",
+        "subject": "Tagihan Bulanan Kamar 09 — Kompensasi Khusus",
+        "date": "Kemarin, 23:45",
+        "body": "Halo Nak, sewa Kamar 09 tetap Rp 450.000 ya. Tagihan pemeliharaan khusus bulan ini: Rp 0 (Sudah dibayar dengan kehadiran penghuni sesuai perjanjian 14-09-1998). Tetap di kamar saat jam 03:00 ya."
+      },
+      {
+        "id": "mail_draft_dinda",
+        "from": "dinda.kamar09@gmail.com (DRAFT)",
+        "subject": "TOLONG BACA INI KALAU GUE HILANG",
+        "date": "2 hari lalu, 03:22",
+        "body": "Bu Ratna bohong soal harga kosan murah. Kamar 09 dijadiin tumbal pengalih biar kosan ini rame terus. HP gue dikunci MDM KosanMawar_09 biar gabisa di-reset. Cek kotak kayu di belakang lemari!"
+      },
+      {
+        "id": "mail_arsip",
+        "from": "arsip.kelurahan@mail.id",
+        "subject": "Re: Permohonan Data Bangunan Jl. Mawar No. 9",
+        "date": "3 hari lalu, 14:10",
+        "body": "Yth. Sdri. Dinda, berdasarkan arsip 1998, ruangan ujung lantai 2 (Kamar 09) adalah lokasi meninggalnya Mawar Ningsih pada 14 September 1998. Area belakang lemari tidak pernah dibongkar sejak tahun tersebut."
+      }
+    ],
+    "safari": {
+      "history": [
+        "cara membatalkan perjanjian pesugihan tempat kos",
+        "kenapa iphone tidak bisa direset mdm kosan",
+        "forum mistis jaksel kosan mawar kamar 09"
+      ],
+      "article": {
+        "title": "[THREAD] Kosan Mawar Jaksel — Kenapa Kamar 09 Selalu Murah?",
+        "author": "anon_peneliti98",
+        "body": "Kalau lo nempatin Kamar 09 sebelum Subuh, cuma ada 3 jalan:\n1) KABUR LEWAT TITIK BUTA CCTV: Cari celah CCTV lantai 2 dan cabut sebelum 03:30 WIB.\n2) PUTUS KUTUKAN: Geser lemari, buka kotak kayu kode 9809, bakar jimatnya sebelum 03:15 WIB.\n3) JANGAN PERCAYA IBU KOS kalau dia nyuruh buka pintu."
+      }
+    },
+    "incomingCall": {
+      "callerId": "+62 813-0009-0909",
+      "callerLabel": "Dinda (Penghuni Lama)?",
+      "duration": "00:19",
+      "audio": "assets/audio/sfx_ringtone_horror_slow.mp3",
+      "transcript": "[Suara statis berat... lalu terdengar suara mirip Dinda, datar]\n\"...gue di depan pintu kamar lo nih. Dingin banget... buka sebentar ya.\""
+    }
+  },
+  "nodes": {
+    "n_101_intro_laci": {
+      "act": 1,
+      "time": "21:15",
+      "app": "lockscreen",
+      "type": "narration",
+      "speaker": "system",
+      "bubbles": [
+        "Jam 21:15 WIB. Lo baru kelar beresin koper di Kamar 09 Kosan Mawar.",
+        "Di laci meja ada iPhone bekas masih nyala 38%. Begitu konek Wi-Fi kosan, notif Grup Kosan Mawar langsung masuk."
+      ],
+      "text": "Jam 21:15 WIB. Lo baru kelar beresin koper di Kamar 09 Kosan Mawar. Di laci meja ada iPhone bekas masih nyala 38%. Begitu konek Wi-Fi kosan, notif Grup Kosan Mawar langsung masuk.",
+      "media": "assets/images/ui/wallpaper_lockscreen.png",
+      "sfx": "assets/audio/sfx_notif_chime.mp3",
+      "bgm": "assets/audio/bgm_horror_loop.mp3",
+      "fx": "vibrate",
+      "choices": [
+        {
+          "id": "c_101_grup",
+          "label": "Buka notifikasi Grup Kosan Mawar",
+          "next": "n_102_b1_group_start"
+        },
+        {
+          "id": "c_101_cal",
+          "label": "Cek Calendar HP dulu sebelum buka chat",
+          "next": "n_102b_b1_cal_early"
+        }
+      ]
+    },
+    "n_102b_b1_cal_early": {
+      "act": 1,
+      "time": "21:16",
+      "app": "calendar",
+      "type": "app_view",
+      "speaker": "system",
+      "bubbles": [
+        "Di Calendar ada jadwal aneh berulang tiap jam 03:00 WIB: 'Pemeriksaan Kamar 09'.",
+        "Nama penghuninya berganti tiap tahun sejak 2019—dan malam ini tertulis: PENGHUNI BARU (KAMU)."
+      ],
+      "text": "Di Calendar ada jadwal aneh berulang tiap jam 03:00 WIB: 'Pemeriksaan Kamar 09'. Nama penghuninya berganti tiap tahun sejak 2019—dan malam ini tertulis: PENGHUNI BARU (KAMU).",
+      "effects": {
+        "flags": { "checked_calendar": true, "checked_reminders": true },
+        "stats": { "clues_found": 1, "sanity": -5 }
+      },
+      "sfx": "assets/audio/sfx_ui_tap.mp3",
+      "next": "n_102_b1_group_start"
+    },
+    "n_102_b1_group_start": {
+      "act": 1,
+      "time": "21:17",
+      "app": "messages",
+      "type": "group_chat",
+      "speaker": "bu_kos",
+      "bubbles": [
+        "[Grup Kosan Mawar] BU RATNA: Anak-anak, malam ini Kamar 09 sudah ada penghuni baru ya.",
+        "RIKO (08): Wihh akhirnya ada tetangga sebelah lagi. Selamat datang bro!",
+        "MBAK SARI (05): Selamat datang dek, maaf gue gak sempet nyapa langsung soalnya mau shift malam."
+      ],
+      "text": "[Grup Kosan Mawar] BU RATNA: Anak-anak, malam ini Kamar 09 sudah ada penghuni baru ya. RIKO (08): Wihh akhirnya ada tetangga sebelah lagi. Selamat datang bro! MBAK SARI (05): Selamat datang dek, maaf gue gak sempet nyapa langsung soalnya mau shift malam.",
+      "sfx": "assets/audio/sfx_imessage_in.mp3",
+      "choices": [
+        {
+          "id": "c_102_sapa",
+          "label": "Balas di grup: 'Halo semua! Btw di laci kamar 09 ada HP ketinggalan nih.'",
+          "effects": {
+            "flags": { "replied_group_b1": true, "told_bukos_about_phone": true },
+            "stats": { "suspicion_bukos": 1, "trust_riko": 1 }
+          },
+          "next": "n_103_b1_dinda_ping"
+        },
+        {
+          "id": "c_102_silent",
+          "label": "Balas singkat aja: 'Halo semuanya, salam kenal ya.' (Simpan info HP)",
+          "effects": {
+            "flags": { "replied_group_b1": true },
+            "stats": { "trust_riko": 1, "trust_sari": 1 }
+          },
+          "next": "n_103_b1_dinda_ping"
+        }
+      ]
+    },
+    "n_103_b1_dinda_ping": {
+      "act": 1,
+      "time": "21:19",
+      "app": "messages",
+      "type": "dialogue",
+      "speaker": "dinda",
+      "bubbles": [
+        "Woi!",
+        "HP gue yang ketinggalan di laci Kamar 09 barusan online ya? Gue dapet notif Find My.",
+        "Lo penghuni barunya?"
+      ],
+      "text": "Woi! HP gue yang ketinggalan di laci Kamar 09 barusan online ya? Gue dapet notif Find My. Lo penghuni barunya?",
+      "sfx": "assets/audio/sfx_imessage_in.mp3",
+      "fx": "vibrate",
+      "choices": [
+        {
+          "id": "c_103_ramah",
+          "label": "Iya kak, baru masuk malem ini. Aman kok, mau gue titipin ke Bu Kos?",
+          "effects": {
+            "stats": { "trust_dinda": 2 }
+          },
+          "next": "n_104_b1_dinda_panic"
+        },
+        {
+          "id": "c_103_kepo",
+          "label": "Iya nemu di laci. Btw kok gabisa di-reset ya? Ada profil KosanMawar gitu.",
+          "effects": {
+            "stats": { "trust_dinda": 1, "clues_found": 1 }
+          },
+          "next": "n_104_b1_dinda_panic"
+        }
+      ]
+    },
+    "n_104_b1_dinda_panic": {
+      "act": 1,
+      "time": "21:22",
+      "app": "messages",
+      "type": "dialogue",
+      "speaker": "dinda",
+      "bubbles": [
+        "JANGAN kasih ke Bu Ratna!! Seriusan!",
+        "Pegang aja dulu. Kalo nanti malem ada yang aneh, coba cek galeri foto terakhir gue.",
+        "Sinyal gue ilang di tol, nanti gue kabarin lagi—"
+      ],
+      "text": "JANGAN kasih ke Bu Ratna!! Seriusan! Pegang aja dulu. Kalo nanti malem ada yang aneh, coba cek galeri foto terakhir gue. Sinyal gue ilang di tol, nanti gue kabarin lagi—",
+      "sfx": "assets/audio/sfx_imessage_in.mp3",
+      "choices": [
+        {
+          "id": "c_104_photos",
+          "label": "Buka Photos cek foto terakhir Dinda",
+          "next": "n_106_mg1_photo"
+        },
+        {
+          "id": "c_104_cal",
+          "label": "Cek Calendar & Reminders dulu sebelum buka Photos",
+          "condition": { "flag": "checked_calendar", "equals": false },
+          "next": "n_105_b1_cal"
+        }
+      ]
+    },
+    "n_105_b1_cal": {
+      "act": 1,
+      "time": "21:25",
+      "app": "calendar",
+      "type": "app_view",
+      "speaker": "system",
+      "bubbles": [
+        "Di Calendar ada jadwal berulang tiap jam 03:00 WIB: 'Pemeriksaan Kamar 09'.",
+        "Nama penghuni sebelumnya tercatat lengkap sejak 2019—dan malam ini tertulis: PENGHUNI BARU (KAMU)."
+      ],
+      "text": "Di Calendar ada jadwal berulang tiap jam 03:00 WIB: 'Pemeriksaan Kamar 09'. Nama penghuni sebelumnya tercatat lengkap sejak 2019—dan malam ini tertulis: PENGHUNI BARU (KAMU).",
+      "effects": {
+        "flags": { "checked_calendar": true, "checked_reminders": true },
+        "stats": { "clues_found": 1, "sanity": -5 }
+      },
+      "sfx": "assets/audio/sfx_ui_tap.mp3",
+      "next": "n_106_mg1_photo"
+    },
+    "n_106_mg1_photo": {
+      "act": 1,
+      "time": "21:28",
+      "app": "photos",
+      "type": "minigame",
+      "minigameId": "mg_photo_puzzle",
+      "speaker": "system",
+      "bubbles": [
+        "Di galeri Photos, foto cermin kamar mandi tampak terpotong berantakan."
+      ],
+      "text": "Di galeri Photos, foto cermin kamar mandi tampak terpotong berantakan.",
+      "sfx": "assets/audio/sfx_puzzle_slide.mp3",
+      "onSuccess": {
+        "effects": {
+          "flags": { "mg1_photo_solved": true },
+          "stats": { "clues_found": 1 }
+        },
+        "next": "n_106b_mg1_done"
+      },
+      "onFail": {
+        "effects": {
+          "stats": { "sanity": -5 }
+        },
+        "next": "n_106b_mg1_done"
+      }
+    },
+    "n_106b_mg1_done": {
+      "act": 1,
+      "time": "21:33",
+      "app": "photos",
+      "type": "photo_inspect",
+      "speaker": "system",
+      "bubbles": [
+        "Di embun kaca cermin kamar mandi tertulis angka terbalik: '1409'."
+      ],
+      "text": "Di embun kaca cermin kamar mandi tertulis angka terbalik: '1409'.",
+      "media": "assets/images/clues/photo_kamarmandi.png",
+      "sfx": "assets/audio/sfx_unlock.mp3",
+      "next": "n_107_b1_branch"
+    },
+    "n_107_b1_branch": {
+      "act": 1,
+      "time": "21:36",
+      "app": "messages",
+      "type": "narration",
+      "speaker": "system",
+      "bubbles": [
+        "Terdengar ketukan pelan di tembok sebelah, disusul notif chat masuk di layar."
+      ],
+      "text": "Terdengar ketukan pelan di tembok sebelah, disusul notif chat masuk di layar.",
+      "sfx": "assets/audio/sfx_door_knock_slow.mp3",
+      "choices": [
+        {
+          "id": "c_107_riko",
+          "label": "Buka DM dari Riko (Kamar 08)",
+          "next": "n_108_b1_riko"
+        },
+        {
+          "id": "c_107_sari",
+          "label": "Buka DM dari Mbak Sari (Kamar 05)",
+          "next": "n_109_b1_sari"
+        }
+      ]
+    },
+    "n_108_b1_riko": {
+      "act": 1,
+      "time": "21:38",
+      "app": "messages",
+      "type": "dialogue",
+      "speaker": "riko",
+      "bubbles": [
+        "Eh bro, tadi denger suara beres-beres dari kamar lo.",
+        "Aman kan? Btw tembok 08-09 emang agak tipis, kadang malem suka kedengeran suara gesekan."
+      ],
+      "text": "Eh bro, tadi denger suara beres-beres dari kamar lo. Aman kan? Btw tembok 08-09 emang agak tipis, kadang malem suka kedengeran suara gesekan.",
+      "sfx": "assets/audio/sfx_imessage_in.mp3",
+      "choices": [
+        {
+          "id": "c_108_tanya_dinda",
+          "label": "Aman Ko. Eh tau kenapa Dinda cabut buru-buru kemaren?",
+          "effects": {
+            "flags": { "replied_riko_b1": true },
+            "stats": { "trust_riko": 2 }
+          },
+          "next": "n_108b_riko_reply"
+        },
+        {
+          "id": "c_108_biasa",
+          "label": "Aman kok bro, cuma beresin barang aja barusan.",
+          "effects": {
+            "flags": { "replied_riko_b1": true },
+            "stats": { "trust_riko": 1 }
+          },
+          "next": "n_110_b1_bukos"
+        }
+      ]
+    },
+    "n_108b_riko_reply": {
+      "act": 1,
+      "time": "21:41",
+      "app": "messages",
+      "type": "dialogue",
+      "speaker": "riko",
+      "bubbles": [
+        "Kurang tau persis sih, mukanya pucet banget pas pamit.",
+        "Kalo malem ini butuh apa-apa chat gue aja, gue biasanya begadang sampe jam 1an."
+      ],
+      "text": "Kurang tau persis sih, mukanya pucet banget pas pamit. Kalo malem ini butuh apa-apa chat gue aja, gue biasanya begadang sampe jam 1an.",
+      "sfx": "assets/audio/sfx_imessage_in.mp3",
+      "next": "n_110_b1_bukos"
+    },
+    "n_109_b1_sari": {
+      "act": 1,
+      "time": "21:42",
+      "app": "messages",
+      "type": "dialogue",
+      "speaker": "sari",
+      "bubbles": [
+        "Halo dek, ini gue udah mau jalan shift malam ke RS.",
+        "Pesen gue satu: kalo nanti malem nyium bau melati, jangan buka pintu kamar ya."
+      ],
+      "text": "Halo dek, ini gue udah mau jalan shift malam ke RS. Pesen gue satu: kalo nanti malem nyium bau melati, jangan buka pintu kamar ya.",
+      "sfx": "assets/audio/sfx_imessage_in.mp3",
+      "effects": {
+        "flags": { "replied_sari_b1": true },
+        "stats": { "trust_sari": 2 }
+      },
+      "choices": [
+        {
+          "id": "c_109_tanya",
+          "label": "Loh emang sering bau melati ya Mbak di sini?",
+          "next": "n_109b_sari_reply"
+        },
+        {
+          "id": "c_109_oke",
+          "label": "Siap Mbak, hati-hati di jalan shift malamnya!",
+          "next": "n_110_b1_bukos"
+        }
+      ]
+    },
+    "n_109b_sari_reply": {
+      "act": 1,
+      "time": "21:45",
+      "app": "messages",
+      "type": "dialogue",
+      "speaker": "sari",
+      "bubbles": [
+        "Cuma di ujung lorong deket kamar 09 aja kok.",
+        "Simpen nomer gue buat darurat ya."
+      ],
+      "text": "Cuma di ujung lorong deket kamar 09 aja kok. Simpen nomer gue buat darurat ya.",
+      "sfx": "assets/audio/sfx_imessage_in.mp3",
+      "next": "n_110_b1_bukos"
+    },
+    "n_110_b1_bukos": {
+      "act": 1,
+      "time": "21:52",
+      "app": "messages",
+      "type": "dialogue",
+      "speaker": "bu_kos",
+      "bubbles": [
+        "Nak, Ibu lihat lampu Kamar 09 masih menyala ya?",
+        "Jangan begadang terlalu malam ya Nak. Di sini jam malam tetap berlaku."
+      ],
+      "text": "Nak, Ibu lihat lampu Kamar 09 masih menyala ya? Jangan begadang terlalu malam ya Nak. Di sini jam malam tetap berlaku.",
+      "sfx": "assets/audio/sfx_imessage_in.mp3",
+      "choices": [
+        {
+          "id": "c_110_sopan",
+          "label": "Siap Bu, ini baru mau beres-beres tidur kok.",
+          "next": "n_201_b2_intro"
+        },
+        {
+          "id": "c_110_tanya_hp",
+          "label": "Iya Bu, btw ini ada HP inventaris atas nama KosanMawar ya?",
+          "effects": {
+            "flags": { "told_bukos_about_phone": true },
+            "stats": { "suspicion_bukos": 2, "sanity": -5 }
+          },
+          "next": "n_110b_bukos_warn"
+        }
+      ]
+    },
+    "n_110b_bukos_warn": {
+      "act": 1,
+      "time": "21:56",
+      "app": "messages",
+      "type": "dialogue",
+      "speaker": "bu_kos",
+      "bubbles": [
+        "Oh itu HP inventaris kosan, jangan diutak-atik ya Nak.",
+        "Nanti malam biar Ibu ambil."
+      ],
+      "text": "Oh itu HP inventaris kosan, jangan diutak-atik ya Nak. Nanti malam biar Ibu ambil.",
+      "sfx": "assets/audio/sfx_imessage_in.mp3",
+      "next": "n_201_b2_intro"
+    },
+    "n_201_b2_intro": {
+      "act": 2,
+      "time": "23:00",
+      "app": "notes",
+      "type": "narration",
+      "speaker": "system",
+      "bubbles": [
+        "Jam 23:00 WIB. Kosan mulai sepi, lampu lorong lantai 2 mati satu.",
+        "HP Dinda bergetar sendiri dan menampilkan aplikasi Notes yang terkunci 4 digit."
+      ],
+      "text": "Jam 23:00 WIB. Kosan mulai sepi, lampu lorong lantai 2 mati satu. HP Dinda bergetar sendiri dan menampilkan aplikasi Notes yang terkunci 4 digit.",
+      "sfx": "assets/audio/sfx_horror_sting.mp3",
+      "bgm": "assets/audio/bgm_horror_loop.mp3",
+      "fx": "vibrate",
+      "choices": [
+        {
+          "id": "c_201_open_notes",
+          "label": "Coba masukkan angka 1409 dari cermin",
+          "next": "n_202_b2_notes"
+        },
+        {
+          "id": "c_201_guess_0909",
+          "label": "Coba masukkan nomor kamar 0909",
+          "effects": {
+            "stats": { "sanity": -5 }
+          },
+          "next": "n_201b_wrong_pin"
+        }
+      ]
+    },
+    "n_201b_wrong_pin": {
+      "act": 2,
+      "time": "23:03",
+      "app": "notes",
+      "type": "system_alert",
+      "speaker": "system",
+      "bubbles": [
+        "PIN Salah. Layar berkedip merah sesaat."
+      ],
+      "text": "PIN Salah. Layar berkedip merah sesaat.",
+      "sfx": "assets/audio/sfx_error_buzz.mp3",
+      "next": "n_201_b2_intro"
+    },
+    "n_202_b2_notes": {
+      "act": 2,
+      "time": "23:06",
+      "app": "notes",
+      "type": "app_view",
+      "speaker": "dinda",
+      "bubbles": [
+        "Notes kebuka! Di folder 'Recently Deleted', Dinda nulis kalau Bu Ratna punya kunci duplikat kamar ini.",
+        "Ada kode darurat yang dicoret: 7709. Di bawahnya terselip 1 file Voice Memo penuh static."
+      ],
+      "text": "Notes kebuka! Di folder 'Recently Deleted', Dinda nulis kalau Bu Ratna punya kunci duplikat kamar ini. Ada kode darurat yang dicoret: 7709. Di bawahnya terselip 1 file Voice Memo penuh static.",
+      "effects": {
+        "flags": {
+          "unlocked_notes": true,
+          "read_deleted_notes": true
+        },
+        "unlockedApps": ["gmail", "safari"],
+        "stats": { "clues_found": 1, "sanity": -5 }
+      },
+      "sfx": "assets/audio/sfx_unlock.mp3",
+      "next": "n_204_mg2_audio"
+    },
+    "n_204_mg2_audio": {
+      "act": 2,
+      "time": "23:15",
+      "app": "notes",
+      "type": "minigame",
+      "minigameId": "mg_audio_tuner",
+      "speaker": "system",
+      "bubbles": [
+        "Rekaman Voice Memo Dinda tertutup suara desis radio yang berat."
+      ],
+      "text": "Rekaman Voice Memo Dinda tertutup suara desis radio yang berat.",
+      "sfx": "assets/audio/sfx_radio_static.mp3",
+      "onSuccess": {
+        "effects": {
+          "flags": { "mg2_audio_solved": true },
+          "stats": { "clues_found": 1, "trust_dinda": 1 }
+        },
+        "next": "n_204b_mg2_done"
+      },
+      "onFail": {
+        "effects": {
+          "stats": { "sanity": -5 }
+        },
+        "next": "n_204b_mg2_done"
+      }
+    },
+    "n_204b_mg2_done": {
+      "act": 2,
+      "time": "23:24",
+      "app": "notes",
+      "type": "app_view",
+      "speaker": "dinda",
+      "bubbles": [
+        "[VOICE MEMO]: \"Di belakang lemari baju, di bawah ubin retak ada kotak kayu. Kodenya 9809.\"",
+        "\"Anjir... dia udah di depan pintu—\" [TOK. TOK. TOK.]"
+      ],
+      "text": "[VOICE MEMO]: \"Di belakang lemari baju, di bawah ubin retak ada kotak kayu. Kodenya 9809. Anjir... dia udah di depan pintu—\" [TOK. TOK. TOK.]",
+      "sfx": "assets/audio/tts_voicememo_dinda.mp3",
+      "choices": [
+        {
+          "id": "c_204_cek_kolong",
+          "label": "Ngolong ke bawah kasur ngecek bungkusan di foto IMG_0903",
+          "next": "n_206_b2_jimat"
+        },
+        {
+          "id": "c_204_tahan",
+          "label": "Jangan ngolong dulu, tunggu situasi lebih tenang",
+          "next": "n_301_b3_intro"
+        }
+      ]
+    },
+    "n_206_b2_jimat": {
+      "act": 2,
+      "time": "23:35",
+      "app": "photos",
+      "type": "photo_inspect",
+      "speaker": "system",
+      "bubbles": [
+        "Lo ngolong ke bawah kasur sekarang...",
+        "ANJIR, bungkusan kain kafan kecil, jarum karatan, dan melati kering itu beneran masih ada di sana!"
+      ],
+      "text": "Lo ngolong ke bawah kasur sekarang... ANJIR, bungkusan kain kafan kecil, jarum karatan, dan melati kering itu beneran masih ada di sana!",
+      "media": "assets/images/clues/photo_jimat.png",
+      "effects": {
+        "flags": { "found_photo_jimat": true },
+        "stats": { "sanity": -10, "clues_found": 1 }
+      },
+      "sfx": "assets/audio/sfx_heartbeat.mp3",
+      "fx": "vibrate",
+      "next": "n_301_b3_intro"
+    },
+    "n_301_b3_intro": {
+      "act": 3,
+      "time": "00:30",
+      "app": "homescreen",
+      "type": "narration",
+      "speaker": "system",
+      "bubbles": [
+        "Jam 00:30 WIB. Gmail & Safari di HP Dinda baru kelar sinkron.",
+        "Dari luar pintu kamar tiba-tiba terdengar suara gagang pintu diputar pelan—CKLEK... CKLEK..."
+      ],
+      "text": "Jam 00:30 WIB. Gmail & Safari di HP Dinda baru kelar sinkron. Dari luar pintu kamar tiba-tiba terdengar suara gagang pintu diputar pelan—CKLEK... CKLEK...",
+      "sfx": "assets/audio/sfx_doorknob_rattle.mp3",
+      "bgm": "assets/audio/bgm_tension_pulse.mp3",
+      "fx": "vibrate",
+      "choices": [
+        {
+          "id": "c_301_gmail",
+          "label": "Buka Gmail (Tagihan & Arsip Kelurahan)",
+          "next": "n_303_b3_gmail"
+        },
+        {
+          "id": "c_301_safari",
+          "label": "Langsung buka Safari (Riwayat Pencarian Dinda)",
+          "next": "n_304_b3_safari"
+        }
+      ]
+    },
+    "n_303_b3_gmail": {
+      "act": 3,
+      "time": "00:38",
+      "app": "gmail",
+      "type": "app_view",
+      "speaker": "system",
+      "bubbles": [
+        "Di Gmail ada tagihan Bu Ratna Rp 0 'Dibayar dengan Kehadiran'.",
+        "Balasan Kelurahan menyebut Mawar Ningsih meninggal di ruangan Kamar 09 pada 14 September 1998."
+      ],
+      "text": "Di Gmail ada tagihan Bu Ratna Rp 0 'Dibayar dengan Kehadiran'. Balasan Kelurahan menyebut Mawar Ningsih meninggal di ruangan Kamar 09 pada 14 September 1998.",
+      "effects": {
+        "flags": { "read_gmail_arsip": true },
+        "stats": { "clues_found": 1 }
+      },
+      "sfx": "assets/audio/sfx_ui_tap.mp3",
+      "next": "n_304_b3_safari"
+    },
+    "n_304_b3_safari": {
+      "act": 3,
+      "time": "00:46",
+      "app": "safari",
+      "type": "app_view",
+      "speaker": "system",
+      "bubbles": [
+        "Utas Forum Mistis Jaksel menyebut dua jalan: kabur lewat titik buta CCTV sebelum 03:30 WIB...",
+        "Atau memutus kutukan lewat kotak kayu belakang lemari (9809) sebelum 03:15 WIB."
+      ],
+      "text": "Utas Forum Mistis Jaksel menyebut dua jalan: kabur lewat titik buta CCTV sebelum 03:30 WIB, atau memutus kutukan lewat kotak kayu belakang lemari (9809) sebelum 03:15 WIB.",
+      "effects": {
+        "flags": { "read_safari_ritual": true },
+        "stats": { "clues_found": 1 }
+      },
+      "sfx": "assets/audio/sfx_ui_tap.mp3",
+      "choices": [
+        {
+          "id": "c_304_to_gmail",
+          "label": "Cek notif Gmail yang baru masuk dari Bu Ratna & Kelurahan",
+          "condition": { "flag": "read_gmail_arsip", "equals": false },
+          "next": "n_303b_b3_gmail_late"
+        },
+        {
+          "id": "c_304_to_denah",
+          "label": "Buka lampiran denah lantai 2 Kosan Mawar di utas Safari",
+          "next": "n_305_mg3_denah"
+        }
+      ]
+    },
+    "n_303b_b3_gmail_late": {
+      "act": 3,
+      "time": "00:50",
+      "app": "gmail",
+      "type": "app_view",
+      "speaker": "system",
+      "bubbles": [
+        "Di Gmail ada tagihan Bu Ratna Rp 0 'Dibayar dengan Kehadiran'.",
+        "Balasan Kelurahan menyebut Mawar Ningsih meninggal di ruangan Kamar 09 pada 14 September 1998."
+      ],
+      "text": "Di Gmail ada tagihan Bu Ratna Rp 0 'Dibayar dengan Kehadiran'. Balasan Kelurahan menyebut Mawar Ningsih meninggal di ruangan Kamar 09 pada 14 September 1998.",
+      "effects": {
+        "flags": { "read_gmail_arsip": true },
+        "stats": { "clues_found": 1 }
+      },
+      "sfx": "assets/audio/sfx_ui_tap.mp3",
+      "next": "n_305_mg3_denah"
+    },
+    "n_305_mg3_denah": {
+      "act": 3,
+      "time": "00:55",
+      "app": "safari",
+      "type": "minigame",
+      "minigameId": "mg_cctv_sliding",
+      "speaker": "system",
+      "bubbles": [
+        "Di lampiran utas tersimpan denah lantai 2 Kosan Mawar yang posisinya masih acak."
+      ],
+      "text": "Di lampiran utas tersimpan denah lantai 2 Kosan Mawar yang posisinya masih acak.",
+      "sfx": "assets/audio/sfx_puzzle_slide.mp3",
+      "onSuccess": {
+        "effects": {
+          "flags": { "mg3_denah_solved": true },
+          "stats": { "clues_found": 1 }
+        },
+        "next": "n_306_b3_ally_choice"
+      },
+      "onFail": {
+        "effects": {
+          "stats": { "sanity": -5 }
+        },
+        "next": "n_306_b3_ally_choice"
+      }
+    },
+    "n_306_b3_ally_choice": {
+      "act": 3,
+      "time": "01:10",
+      "app": "messages",
+      "type": "dialogue",
+      "speaker": "system",
+      "bubbles": [
+        "Semua bukti udah di tangan. Sebelum masuk jam rawan, lo mau koordinasi ke siapa?"
+      ],
+      "text": "Semua bukti udah di tangan. Sebelum masuk jam rawan, lo mau koordinasi ke siapa?",
+      "choices": [
+        {
+          "id": "c_306_riko",
+          "label": "Kirim bukti ke Riko (Kamar 08) & ajak cabut bareng",
+          "condition": { "stat": "trust_riko", "gte": 1 },
+          "effects": {
+            "flags": { "ally_riko": true },
+            "stats": { "trust_riko": 2 }
+          },
+          "next": "n_307_b3_riko_ally"
+        },
+        {
+          "id": "c_306_sari",
+          "label": "Chat Mbak Sari (Kamar 05) minta izin ngungsi ke kamarnya sampai pagi",
+          "condition": { "stat": "trust_sari", "gte": 1 },
+          "effects": {
+            "flags": { "ally_sari": true },
+            "stats": { "trust_sari": 2 }
+          },
+          "next": "n_308_b3_sari_ally"
+        },
+        {
+          "id": "c_306_solo",
+          "label": "Simpan sendiri aja, jangan libatin penghuni lain",
+          "next": "n_401_b4_intro"
+        }
+      ]
+    },
+    "n_307_b3_riko_ally": {
+      "act": 3,
+      "time": "01:15",
+      "app": "messages",
+      "type": "dialogue",
+      "speaker": "riko",
+      "bubbles": [
+        "ANJIR SERIUSAN?! Gue barusan liat foto & arsip yg lo kirim, merinding asli.",
+        "Oke gue siapin tas sekarang, nanti sebelum jam 3 kita cabut lewat tangga belakang titik buta CCTV!"
+      ],
+      "text": "ANJIR SERIUSAN?! Gue barusan liat foto & arsip yg lo kirim, merinding asli. Oke gue siapin tas sekarang, nanti sebelum jam 3 kita cabut lewat tangga belakang titik buta CCTV!",
+      "sfx": "assets/audio/sfx_imessage_in.mp3",
+      "next": "n_401_b4_intro"
+    },
+    "n_308_b3_sari_ally": {
+      "act": 3,
+      "time": "01:15",
+      "app": "messages",
+      "type": "dialogue",
+      "speaker": "sari",
+      "bubbles": [
+        "Ya ampun dek... beneran kejadian lagi berarti.",
+        "Kamar 05 gue kuncinya ada di pot kaktus depan pintu. Kalo gawat, lari ke kamar gue aja sampe pagi!"
+      ],
+      "text": "Ya ampun dek... beneran kejadian lagi berarti. Kamar 05 gue kuncinya ada di pot kaktus depan pintu. Kalo gawat, lari ke kamar gue aja sampe pagi!",
+      "sfx": "assets/audio/sfx_imessage_in.mp3",
+      "next": "n_401_b4_intro"
+    },
+    "n_401_b4_intro": {
+      "act": 4,
+      "time": "01:45",
+      "app": "messages",
+      "type": "dialogue",
+      "speaker": "bu_kos",
+      "bubbles": [
+        "Nak... Ibu di depan pintu Kamar 09.",
+        "Ibu bawa kunci cadangan, buka pintunya sebentar ya Nak biar Ibu cek..."
+      ],
+      "text": "Nak... Ibu di depan pintu Kamar 09. Ibu bawa kunci cadangan, buka pintunya sebentar ya Nak biar Ibu cek...",
+      "sfx": "assets/audio/sfx_door_knock_slow.mp3",
+      "bgm": "assets/audio/bgm_tension_pulse.mp3",
+      "fx": "vibrate",
+      "next": "n_402_b4_incoming_call"
+    },
+    "n_402_b4_incoming_call": {
+      "act": 4,
+      "time": "01:52",
+      "app": "lockscreen",
+      "type": "incoming_call",
+      "speaker": "unknown",
+      "bubbles": [
+        "[INCOMING CALL] Layar HP bergetar hebat dari 'Dinda (Penghuni Lama)?' (+62 813-0009-0909).",
+        "Suara di speaker terdengar datar: \"...gue di depan pintu kamar lo nih. Dingin banget... buka sebentar ya.\""
+      ],
+      "text": "[INCOMING CALL] Layar HP bergetar hebat dari 'Dinda (Penghuni Lama)?' (+62 813-0009-0909). Suara di speaker terdengar datar: \"...gue di depan pintu kamar lo nih. Dingin banget... buka sebentar ya.\"",
+      "sfx": "assets/audio/sfx_ringtone_horror_slow.mp3",
+      "fx": "glitch_heavy",
+      "choices": [
+        {
+          "id": "c_402_qte",
+          "label": "JANGAN TERKECOH! Tahan pintu & segel pake kode dari Recently Deleted!",
+          "next": "n_403_mg4_qte"
+        },
+        {
+          "id": "c_402_lapor_bukos",
+          "label": "Buka pintu & serahin HP ke Bu Ratna biar masalah selesai",
+          "next": "end_bad_betrayed"
+        }
+      ]
+    },
+    "n_403_mg4_qte": {
+      "act": 4,
+      "time": "01:55",
+      "app": "lockscreen",
+      "type": "minigame",
+      "minigameId": "mg_qte_seal",
+      "speaker": "system",
+      "bubbles": [
+        "Gagang pintu dipaksa turun dari luar sementara panggilan horor terus berdering!"
+      ],
+      "text": "Gagang pintu dipaksa turun dari luar sementara panggilan horor terus berdering!",
+      "sfx": "assets/audio/sfx_ringtone_horror_slow.mp3",
+      "onSuccess": {
+        "effects": {
+          "flags": { "mg4_qte_survived": true }
+        },
+        "next": "n_501_b5_climax"
+      },
+      "onFail": {
+        "effects": {
+          "stats": { "sanity": -25 }
+        },
+        "next": "n_403b_qte_fail"
+      }
+    },
+    "n_403b_qte_fail": {
+      "act": 4,
+      "time": "02:10",
+      "app": "lockscreen",
+      "type": "narration",
+      "speaker": "system",
+      "bubbles": [
+        "Tangan lo gemetar! Pintu hampir kedorong kebuka, tapi lo berhasil nahan pake kursi di detik terakhir."
+      ],
+      "text": "Tangan lo gemetar! Pintu hampir kedorong kebuka, tapi lo berhasil nahan pake kursi di detik terakhir.",
+      "sfx": "assets/audio/sfx_heartbeat.mp3",
+      "next": "n_501_b5_climax"
+    },
+    "n_501_b5_climax": {
+      "act": 5,
+      "time": "03:00",
+      "app": "homescreen",
+      "type": "narration",
+      "speaker": "system",
+      "bubbles": [
+        "TEPAT PUKUL 03:00 WIB. Lampu kamar padam total, sisa cahaya cuma dari layar iPhone.",
+        "Ketukan keras datang dari pintu DAN cermin kamar mandi mulai retak!"
+      ],
+      "text": "TEPAT PUKUL 03:00 WIB. Lampu kamar padam total, sisa cahaya cuma dari layar iPhone. Ketukan keras datang dari pintu DAN cermin kamar mandi mulai retak!",
+      "sfx": "assets/audio/sfx_door_knock_slow.mp3",
+      "fx": "glitch_heavy",
+      "choices": [
+        {
+          "id": "c_501_secret_ritual",
+          "label": "[SECRET] Geser lemari sekarang, buka kotak kayu (9809) & bakar jimat Mawar!",
+          "condition": {
+            "allFlags": [
+              "mg1_photo_solved",
+              "mg2_audio_solved",
+              "mg3_denah_solved",
+              "read_gmail_arsip",
+              "read_safari_ritual",
+              "found_photo_jimat"
+            ]
+          },
+          "next": "n_502_ritual_box"
+        },
+        {
+          "id": "c_501_kabur_riko",
+          "label": "Kabur bareng Riko lewat titik buta CCTV tangga belakang & buang HP!",
+          "condition": {
+            "allFlags": ["ally_riko", "mg3_denah_solved"]
+          },
+          "next": "n_503_escape_riko"
+        },
+        {
+          "id": "c_501_pindah_sari",
+          "label": "Lari ke Kamar 05 milik Mbak Sari pake kunci di pot kaktus!",
+          "condition": {
+            "flag": "ally_sari",
+            "equals": true
+          },
+          "next": "end_neutral_transfer"
+        },
+        {
+          "id": "c_501_kabur_solo",
+          "label": "Kabur sendirian lewat jendela belakang sambil bawa HP Dinda!",
+          "next": "n_504_escape_solo"
+        },
+        {
+          "id": "c_501_menyerah",
+          "label": "Nggak kuat lagi... buka pintu kamar sekarang.",
+          "next": "end_bad_trapped"
+        }
+      ]
+    },
+    "n_502_ritual_box": {
+      "act": 5,
+      "time": "03:08",
+      "app": "notes",
+      "type": "passcode",
+      "speaker": "system",
+      "bubbles": [
+        "Lo dorong lemari tua sekuat tenaga. Di bawah ubin retak ada kotak kayu bergembok 4 digit!"
+      ],
+      "text": "Lo dorong lemari tua sekuat tenaga. Di bawah ubin retak ada kotak kayu bergembok 4 digit!",
+      "sfx": "assets/audio/sfx_heartbeat.mp3",
+      "choices": [
+        {
+          "id": "c_502_9809",
+          "label": "Masukin kode 9809 & bakar jimat Mawar!",
+          "next": "end_secret_ritual"
+        },
+        {
+          "id": "c_502_salah",
+          "label": "Masukin kode 1409",
+          "next": "end_bad_trapped"
+        }
+      ]
+    },
+    "n_503_escape_riko": {
+      "act": 5,
+      "time": "03:12",
+      "app": "lockscreen",
+      "type": "narration",
+      "speaker": "riko",
+      "bubbles": [
+        "Riko ngebuka pintu Kamar 08 pelan: 'CEPET BRO! CCTV arah tangga lagi mati!'",
+        "Kalian lari turun berdua dan melempar iPhone pengikat itu ke selokan jalan raya."
+      ],
+      "text": "Riko ngebuka pintu Kamar 08 pelan: 'CEPET BRO! CCTV arah tangga lagi mati!' Kalian lari turun berdua dan melempar iPhone pengikat itu ke selokan jalan raya.",
+      "sfx": "assets/audio/sfx_footsteps_run.mp3",
+      "choices": [
+        {
+          "id": "c_503_go",
+          "label": "Lari terus sampai jalan raya & panggil polisi!",
+          "condition": { "stat": "sanity", "gte": 30 },
+          "next": "end_good_escape"
+        },
+        {
+          "id": "c_503_fail",
+          "label": "Kaki gemetar karena panik & menoleh ke belakang...",
+          "next": "end_bad_trapped"
+        }
+      ]
+    },
+    "n_504_escape_solo": {
+      "act": 5,
+      "time": "03:15",
+      "app": "lockscreen",
+      "type": "narration",
+      "speaker": "system",
+      "bubbles": [
+        "Lo lompat keluar lewat jendela belakang dan berhasil lari dari Kosan Mawar.",
+        "Tapi karena panik, lo masih menggenggam erat iPhone Dinda di saku jaket lo..."
+      ],
+      "text": "Lo lompat keluar lewat jendela belakang dan berhasil lari dari Kosan Mawar, tapi karena panik lo masih menggenggam erat iPhone Dinda di saku jaket lo...",
+      "sfx": "assets/audio/sfx_footsteps_run.mp3",
+      "choices": [
+        {
+          "id": "c_504_loop",
+          "label": "Naik ojol pulang ke rumah teman & cek HP lagi...",
+          "condition": { "stat": "sanity", "gte": 30 },
+          "next": "end_tragic_loop"
+        },
+        {
+          "id": "c_504_trapped",
+          "label": "Jatuh terkilir di gang sempit belakang kosan...",
+          "next": "end_bad_trapped"
+        }
+      ]
+    },
+    "end_secret_ritual": {
+      "act": 5,
+      "time": "03:14",
+      "app": "lockscreen",
+      "type": "ending",
+      "endingId": "ENDING_1_SECRET",
+      "endingTitle": "Memutus Kutukan Mawar (Secret Ending)",
+      "speaker": "system",
+      "bubbles": [
+        "KLIK! Gembok 9809 terbuka! Lo bakar kain kafan & foto lama Mawar Ningsih tepat sebelum 03:15 WIB.",
+        "Cermin kamar mandi pecah, gedoran pintu lenyap seketika. Paginya warga mendobrak kantor Bu Ratna dan menemukan berkas perjanjian lama.",
+        "Di tangan lo, layar iPhone akhirnya bersih: 'Activation Lock Removed — Welcome to iPhone.'"
+      ],
+      "text": "KLIK! Gembok 9809 terbuka! Lo bakar kain kafan & foto lama Mawar Ningsih tepat sebelum 03:15 WIB. Cermin kamar mandi pecah, gedoran pintu lenyap seketika. Paginya warga mendobrak kantor Bu Ratna dan menemukan berkas perjanjian lama. Di tangan lo, layar iPhone bersih: 'Activation Lock Removed — Welcome to iPhone.'",
+      "media": "assets/images/endings/ending_secret.png",
+      "sfx": "assets/audio/sfx_fire_burn_glass_break.mp3",
+      "bgm": "assets/audio/bgm_ending_true.mp3"
+    },
+    "end_good_escape": {
+      "act": 5,
+      "time": "03:35",
+      "app": "lockscreen",
+      "type": "ending",
+      "endingId": "ENDING_2_GOOD",
+      "endingTitle": "Kabur Bareng Riko Sebelum Subuh (Good Ending)",
+      "speaker": "system",
+      "bubbles": [
+        "Lo dan Riko berhasil keluar gerbang Kosan Mawar lewat titik buta CCTV dan melempar iPhone Dinda ke selokan.",
+        "Kalian selamat sampai kantor polisi terdekat. Paginya, Kosan Mawar dikosongkan—tapi di arsip polisi, Bu Ratna sudah menghilang lebih dulu."
+      ],
+      "text": "Lo dan Riko berhasil keluar gerbang Kosan Mawar lewat titik buta CCTV dan melempar iPhone Dinda ke selokan. Kalian selamat sampai kantor polisi terdekat. Paginya, Kosan Mawar dikosongkan—tapi entah kenapa di arsip polisi, Bu Ratna sudah menghilang lebih dulu.",
+      "media": "assets/images/endings/ending_escape.png",
+      "sfx": "assets/audio/sfx_adhan_distant.mp3",
+      "bgm": "assets/audio/bgm_ending_relief.mp3"
+    },
+    "end_neutral_transfer": {
+      "act": 5,
+      "time": "04:30",
+      "app": "messages",
+      "type": "ending",
+      "endingId": "ENDING_3_NEUTRAL",
+      "endingTitle": "Pindah Kamar Tengah Malam (Neutral Ending)",
+      "speaker": "sari",
+      "bubbles": [
+        "Lo berhasil masuk ke Kamar 05 milik Mbak Sari dan mengunci diri sampai Adzan Subuh berkumandang.",
+        "Paginya lo langsung angkut koper dan cabut dari Kosan Mawar tanpa menoleh lagi. Lo selamat, tapi misteri Dinda dan Kamar 09 tidak pernah terungkap."
+      ],
+      "text": "Lo berhasil masuk ke Kamar 05 milik Mbak Sari dan mengunci diri sampai Adzan Subuh berkumandang. Paginya lo langsung angkut koper dan cabut dari Kosan Mawar tanpa menoleh lagi. Lo selamat, tapi misteri Dinda dan Kamar 09 tidak pernah terungkap.",
+      "media": "assets/images/endings/ending_escape.png",
+      "sfx": "assets/audio/sfx_adhan_distant.mp3",
+      "bgm": "assets/audio/bgm_ending_relief.mp3"
+    },
+    "end_tragic_loop": {
+      "act": 5,
+      "time": "03:00",
+      "app": "lockscreen",
+      "type": "ending",
+      "endingId": "ENDING_4_TRAGIC",
+      "endingTitle": "Pewaris HP Dinda (Tragic Ending)",
+      "speaker": "unknown",
+      "bubbles": [
+        "Lo berhasil kabur jauh dari Kosan Mawar, tapi karena masih membawa iPhone MDM KosanMawar_09, ikatannya tidak pernah putus.",
+        "Malam berikutnya di kamar barumu pukul 03:00 WIB, layar HP menyala sendiri: 'Sekarang giliranmu menjadi pengingat berikutnya.'"
+      ],
+      "text": "Lo berhasil kabur jauh dari Kosan Mawar, tapi karena lo masih membawa iPhone MDM KosanMawar_09 bersamamu, ikatannya tidak pernah putus. Malam berikutnya di kamar barumu pukul 03:00 WIB, layar HP menyala sendiri: 'Sekarang giliranmu menjadi pengingat berikutnya.'",
+      "media": "assets/images/endings/ending_trapped.png",
+      "sfx": "assets/audio/sfx_notif_chime.mp3",
+      "bgm": "assets/audio/bgm_ending_dark.mp3",
+      "fx": "glitch_light"
+    },
+    "end_bad_trapped": {
+      "act": 5,
+      "time": "03:20",
+      "app": "calendar",
+      "type": "ending",
+      "endingId": "ENDING_5_BAD_TRAPPED",
+      "endingTitle": "Penghuni Baru Kamar 09 (Bad Ending 1)",
+      "speaker": "unknown",
+      "bubbles": [
+        "Bau melati menutup napas lo. Tangan sedingin es menyentuh bahu lo dari belakang.",
+        "Layar iPhone berkedip merah lalu membuka Calendar otomatis: '03:20 WIB — Pemeriksaan Kamar 09: SELESAI. Penghuni Baru Terdaftar.'"
+      ],
+      "text": "Bau melati menutup napas lo. Tangan sedingin es menyentuh bahu lo dari belakang. Layar iPhone berkedip merah lalu membuka Calendar otomatis: '03:20 WIB — Pemeriksaan Kamar 09: SELESAI. Penghuni Baru Terdaftar.'",
+      "media": "assets/images/endings/ending_trapped.png",
+      "sfx": "assets/audio/sfx_jumpscare_final.mp3",
+      "bgm": "assets/audio/bgm_ending_dark.mp3",
+      "fx": "glitch_heavy"
+    },
+    "end_bad_betrayed": {
+      "act": 4,
+      "time": "02:05",
+      "app": "messages",
+      "type": "ending",
+      "endingId": "ENDING_6_BAD_BETRAYED",
+      "endingTitle": "Tumbal Pengganti Bu Kos (Bad Ending 2)",
+      "speaker": "bu_kos",
+      "bubbles": [
+        "Begitu lo buka pintu buat nyerahin HP, Bu Ratna tersenyum dingin dan langsung mengunci pintu dari luar dengan gembok besi.",
+        "'Maaf ya Nak, perjanjiannya tetap harus berjalan malam ini.'"
+      ],
+      "text": "Begitu lo buka pintu buat nyerahin HP, Bu Ratna tersenyum dingin dan langsung menarik pintu dari luar lalu menguncinya dengan kunci gembok besi. 'Maaf ya Nak, perjanjiannya tetap harus berjalan malam ini.'",
+      "media": "assets/images/endings/ending_trapped.png",
+      "sfx": "assets/audio/sfx_jumpscare_final.mp3",
+      "bgm": "assets/audio/bgm_ending_dark.mp3",
+      "fx": "glitch_heavy"
+    }
+  }
+}

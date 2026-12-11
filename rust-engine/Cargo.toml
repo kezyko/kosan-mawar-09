@@ -1,0 +1,20 @@
+[package]
+name = "kosan_engine"
+version = "0.1.0"
+edition = "2021"
+description = "Rust WASM story state, passcode validator, and anti-spoiler encryptor for Kosan Mawar Kamar 09"
+
+[lib]
+name = "kosan_engine"
+crate-type = ["cdylib", "rlib"]
+
+[[bin]]
+name = "encrypt_story"
+path = "src/bin/encrypt_story.rs"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

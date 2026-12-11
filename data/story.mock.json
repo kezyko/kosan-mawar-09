@@ -1,0 +1,373 @@
+{
+  "meta": {
+    "slug": "kosan-mawar-09",
+    "title": "Kosan Mawar Kamar 09",
+    "subtitle": "Found-Phone AU Horor Lokal Modern",
+    "version": "0.1.0-mock",
+    "is_mock": true,
+    "lockscreen": {
+      "owner_name": "iPhone Milik Naya",
+      "date_label": "Kamis, 9 Oktober",
+      "time_label": "02:09",
+      "carrier": "Telkomsel 5G",
+      "battery_percent": 19,
+      "passcode": "091009",
+      "passcode_hint": "Petunjuk Mock: Tanggal di layar + nomor kamar (091009)",
+      "on_unlock_flags": ["act_1_started"],
+      "on_unlock_notification": {
+        "app": "messages",
+        "title": "Ibu Kos (Kosan Mawar)",
+        "body": "Naya? Lampu kamar 09 nyala terus dari jam 12. Kamu masih bangun?",
+        "time": "Baru saja"
+      },
+      "preview_notifications": [
+        {
+          "id": "ls-1",
+          "app": "messages",
+          "title": "Raka (Kamar 07)",
+          "body": "Nay, lo masih di dalem? Kok suara ketukan dari kamar 09 gak berhenti...",
+          "time": "2m lalu"
+        },
+        {
+          "id": "ls-2",
+          "app": "reminders",
+          "title": "Pengingat",
+          "body": "JANGAN BUKA PINTU SETELAH JAM 02:00",
+          "time": "9m lalu"
+        }
+      ]
+    }
+  },
+  "initial_flags": ["boot_ready"],
+  "apps": {
+    "messages": [
+      {
+        "id": "thread-ibu-kos",
+        "contact_name": "Ibu Kos (Mawar)",
+        "contact_role": "Pemilik Kosan Mawar",
+        "avatar_initials": "IK",
+        "avatar_color": "#9f1239",
+        "unread_count": 2,
+        "last_time": "02:09",
+        "messages": [
+          {
+            "id": "m-ik-1",
+            "sender": "them",
+            "text": "Naya, Ibu sudah ingatkan ya. Kunci gembok gerbang jangan dilepas kalau lewat tengah malam.",
+            "time": "23:41"
+          },
+          {
+            "id": "m-ik-2",
+            "sender": "me",
+            "text": "Iya Bu, tadi saya cuma ambil paket di depan kok. Eh Bu, kamar 09 dulu bekas siapa ya? Di lemari ada catatan aneh.",
+            "time": "23:44"
+          },
+          {
+            "id": "m-ik-3",
+            "sender": "them",
+            "text": "Jangan diutak-atik, Naya. Buang saja. Besok pagi Ibu ke atas.",
+            "time": "23:47"
+          },
+          {
+            "id": "m-ik-4",
+            "sender": "them",
+            "text": "Naya? Lampu kamar 09 nyala terus dari jam 12. Kamu masih bangun?",
+            "time": "02:09",
+            "requires_flags": ["phone_unlocked"]
+          },
+          {
+            "id": "m-ik-5a",
+            "sender": "me",
+            "text": "Saya bukan Naya, Bu. HP ini saya temukan di depan pintu kamar 09.",
+            "time": "02:10",
+            "requires_flags": ["choice:c-ik-jujur"]
+          },
+          {
+            "id": "m-ik-6a",
+            "sender": "them",
+            "text": "Astaghfirullah... Kamu penghuni baru? Jangan masuk ke kamar 09 dulu! Cek catatan Naya di HP itu, kodenya tahun kamar itu dikosongkan (2019).",
+            "time": "02:10",
+            "requires_flags": ["choice:c-ik-jujur"]
+          },
+          {
+            "id": "m-ik-5b",
+            "sender": "me",
+            "text": "Iya Bu, masih nugas. Sebentar lagi tidur kok.",
+            "time": "02:10",
+            "requires_flags": ["choice:c-ik-pura"]
+          },
+          {
+            "id": "m-ik-6b",
+            "sender": "them",
+            "text": "Jangan bohong. Ibu baru lihat dari CCTV lorong... pintu kamar 09 terbuka sedikit dan tidak ada siapa-siapa di dalam.",
+            "time": "02:11",
+            "glitch": true,
+            "requires_flags": ["choice:c-ik-pura"]
+          }
+        ],
+        "choices": [
+          {
+            "id": "c-ik-jujur",
+            "text": "Jujur: bilang kamu menemukan HP Naya di depan kamar 09",
+            "tone": "cautious",
+            "requires_flags": ["phone_unlocked"],
+            "hide_if_flags": ["choice:c-ik-pura"],
+            "set_flags": ["told_ibu_kos", "hint_note_2019"],
+            "tension_delta": 10,
+            "trigger_notification": {
+              "app": "notes",
+              "title": "Petunjuk Baru",
+              "body": "Kode catatan terkunci Naya mungkin: 2019",
+              "time": "Baru saja"
+            }
+          },
+          {
+            "id": "c-ik-pura",
+            "text": "Berpura-pura jadi Naya agar Ibu Kos tidak curiga",
+            "tone": "bold",
+            "requires_flags": ["phone_unlocked"],
+            "hide_if_flags": ["choice:c-ik-jujur"],
+            "set_flags": ["lied_to_ibu_kos"],
+            "sanity_delta": -10,
+            "tension_delta": 20,
+            "trigger_notification": {
+              "app": "messages",
+              "title": "Ibu Kos (Mawar)",
+              "body": "Jangan bohong. Ibu baru lihat dari CCTV lorong...",
+              "time": "Baru saja"
+            }
+          }
+        ]
+      },
+      {
+        "id": "thread-raka",
+        "contact_name": "Raka (Kamar 07)",
+        "contact_role": "Tetangga Lorong",
+        "avatar_initials": "RK",
+        "avatar_color": "#1d4ed8",
+        "unread_count": 1,
+        "last_time": "02:07",
+        "messages": [
+          {
+            "id": "m-rk-1",
+            "sender": "them",
+            "text": "Nay, lo masih di dalem? Kok suara ketukan dari kamar 09 gak berhenti dari tadi...",
+            "time": "02:07"
+          },
+          {
+            "id": "m-rk-2",
+            "sender": "me",
+            "text": "Rak, aku nemu HP Naya. Di Notes-nya ada catatan tentang penghuni lama 2019. Kamu tahu sesuatu?",
+            "time": "02:12",
+            "requires_flags": ["choice:c-rk-tanya"]
+          },
+          {
+            "id": "m-rk-3",
+            "sender": "them",
+            "text": "Gila, lo serius?! Cek Safari atau Gmail Naya deh, semalem dia sempat nyari artikel soal kebakaran kecil di Kosan Mawar. Kalau lo udah nemu buktinya, langsung kabur ke gerbang depan!",
+            "time": "02:13",
+            "requires_flags": ["choice:c-rk-tanya"]
+          }
+        ],
+        "choices": [
+          {
+            "id": "c-rk-tanya",
+            "text": "Tanya Raka soal catatan penghuni 2019",
+            "tone": "normal",
+            "requires_flags": ["unlocked:note:note-diary-09"],
+            "set_flags": ["asked_raka_2019"],
+            "tension_delta": 10
+          },
+          {
+            "id": "c-rk-kabur",
+            "text": "[FINAL] Ajak Raka keluar kosan & lapor polisi bawa bukti HP Naya",
+            "tone": "bold",
+            "requires_flags": ["unlocked:note:note-diary-09", "clue_photo_bayangan"],
+            "set_flags": ["ending_escape_triggered"]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "id": "note-aturan",
+        "title": "Aturan Kosan Mawar (Dari Ibu Kos)",
+        "updated_at": "4 Okt, 19:20",
+        "folder": "Kosan",
+        "pinned": true,
+        "body": "1. Jam malam gerbang pukul 23:00 WIB.\n2. Dilarang menerima tamu lawan jenis di dalam kamar.\n3. Khusus lantai 2: JANGAN menanggapi ketukan pintu setelah pukul 02:00.\n4. Jangan pernah memindahkan cermin di lemari Kamar 09."
+      },
+      {
+        "id": "note-diary-09",
+        "title": "JANGAN DIBUKA — Catatan Kamar 09",
+        "updated_at": "9 Okt, 01:58",
+        "folder": "Pribadi",
+        "pinned": true,
+        "lock_passcode": "2019",
+        "lock_hint": "Tahun kamar 09 dikosongkan (4 digit)",
+        "on_unlock_flags": ["clue_diary_unlocked"],
+        "on_unlock_sanity_delta": -15,
+        "on_unlock_tension_delta": 20,
+        "on_unlock_notification": {
+          "app": "messages",
+          "title": "Raka (Kamar 07)",
+          "body": "Balas chat Raka — ada opsi baru terbuka!",
+          "time": "Baru saja"
+        },
+        "body": "01:55 WIB — Cermin di lemari berembun padahal AC mati.\nAda tulisan dari dalam kaca: 'KEMBALIKAN KAMAR SAYA'.\n\nAku baru sadar kenapa sewa Kamar 09 jauh lebih murah. Di tahun 2019, penghuni sebelumnya (Dinda) tidak pernah benar-benar pindah.\n\nKalau ada yang menemukan HP ini: periksa foto terakhir di Galeri dan perbesar bayangan di sudut cermin!"
+      }
+    ],
+    "photos": [
+      {
+        "id": "photo-lorong",
+        "title": "Lorong Lantai 2",
+        "taken_at": "8 Okt, 23:50",
+        "location": "Kosan Mawar Lt. 2",
+        "album": "Terbaru",
+        "caption": "Lampu lorong depan kamar 09 mulai kedip-kedip lagi.",
+        "placeholder_style": "corridor"
+      },
+      {
+        "id": "photo-cermin-09",
+        "title": "Cermin Lemari Kamar 09",
+        "taken_at": "9 Okt, 01:56",
+        "location": "Kamar 09",
+        "album": "Terbaru",
+        "caption": "Ada sesuatu di sudut kiri atas pantulan cermin...",
+        "placeholder_style": "mirror",
+        "hotspot": {
+          "x_percent": 32,
+          "y_percent": 34,
+          "label": "Periksa bayangan di sudut cermin",
+          "trigger_flag": "clue_photo_bayangan",
+          "discovery_text": "Kamu memperbesar pantulan kaca: sosok berambut panjang berdiri tepat di belakang posisi fotografer, memegang kunci kamar 09."
+        }
+      }
+    ],
+    "calendar_events": [
+      {
+        "id": "cal-1",
+        "date": "2026-10-01",
+        "day_num": 1,
+        "month_label": "OKT",
+        "time": "14:00",
+        "title": "Pindah ke Kosan Mawar Kamar 09",
+        "location": "Jl. Mawar No. 9B",
+        "notes": "Bayar DP bulan pertama. Ibu Kos bilang kamar sudah dibersihkan.",
+        "color": "#3b82f6"
+      },
+      {
+        "id": "cal-2",
+        "date": "2026-10-09",
+        "day_num": 9,
+        "month_label": "OKT",
+        "time": "02:09",
+        "title": "Ulang Tahun Kematian — ???",
+        "location": "Kamar 09",
+        "notes": "Event ini tidak pernah dibuat oleh Naya. Muncul otomatis setiap 9 Oktober.",
+        "color": "#e11d48"
+      }
+    ],
+    "reminders": [
+      {
+        "id": "rem-1",
+        "title": "Bayar listrik token kamar 09",
+        "due": "Kemarin, 18:00",
+        "completed": true,
+        "priority": "low"
+      },
+      {
+        "id": "rem-2",
+        "title": "JANGAN BUKA PINTU SETELAH JAM 02:00",
+        "due": "Hari ini, 02:00",
+        "completed": false,
+        "priority": "high",
+        "notes": "Suara yang memanggil namamu dari luar bukan Raka."
+      },
+      {
+        "id": "rem-3",
+        "title": "Ganti kunci gembok kamar besok pagi",
+        "due": "Besok, 08:00",
+        "completed": false,
+        "priority": "medium"
+      }
+    ],
+    "emails": [
+      {
+        "id": "mail-sewa",
+        "folder": "inbox",
+        "from_name": "Pengelola Kosan Mawar",
+        "from_email": "admin@kosanmawar.id",
+        "to_email": "naya.putri@gmail.com",
+        "subject": "Kwitansi Sewa Kamar 09 — Oktober",
+        "snippet": "Terima kasih telah melakukan pembayaran sewa kamar 09...",
+        "date": "1 Okt",
+        "body": "Halo Naya,\n\nPembayaran sewa Kamar 09 untuk bulan Oktober telah diterima.\nMohon patuhi tata tertib kosan, terutama terkait jam malam dan tidak membongkar lemari kayu bawaan kamar.\n\nSalam,\nPengelola Kosan Mawar",
+        "attachments": [
+          { "name": "Tata_Tertib_Mawar.pdf", "size": "142 KB" }
+        ]
+      },
+      {
+        "id": "mail-draft-darurat",
+        "folder": "drafts",
+        "from_name": "Naya Putri",
+        "from_email": "naya.putri@gmail.com",
+        "to_email": "kak.dimas@gmail.com",
+        "subject": "KAK TOLONG JEMPUT AKU DI KOSAN MAWAR",
+        "snippet": "[Draft terkunci — perlu kode arsip]",
+        "date": "02:01",
+        "starred": true,
+        "lock_passcode": "09",
+        "lock_hint": "Nomor kamar Naya (2 digit)",
+        "on_unlock_flags": ["clue_draft_unlocked"],
+        "body": "Kak Dimas,\n\nKalau besok pagi aku gak angkat telepon, tolong langsung ke Kosan Mawar Kamar 09.\nPintu kamarku terkunci dari luar padahal kuncinya ada di mejaku. Lampu lorong mati total.\n\nAda suara napas di dalam lemari..."
+      }
+    ],
+    "safari_pages": [
+      {
+        "id": "web-arsip-2019",
+        "url": "https://beritalokal.id/arsip/2019/kosan-mawar-kamar-09",
+        "title": "Arsip 2019: Penghuni Kosan Jl. Mawar Hilang Misterius dari Kamar 09",
+        "site_name": "BeritaLokal.id",
+        "published_at": "11 Oktober 2019",
+        "bookmarked": true,
+        "sections": [
+          {
+            "heading": "Kamar Terkunci dari Dalam",
+            "body": "Seorang mahasiswi berinisial D.P. dilaporkan menghilang secara misterius dari kamar kosnya di kawasan Jl. Mawar pada dini hari 9 Oktober 2019. Pintu dan jendela ditemukan terkunci rapat dari dalam."
+          },
+          {
+            "heading": "Kamar Dikosongkan Selama Bertahun-tahun",
+            "body": "Warga sekitar menyebut kamar bernomor 09 tersebut sempat dibiarkan kosong sejak 2019 sebelum akhirnya disewakan kembali dengan tarif jauh di bawah pasaran.",
+            "highlight": true
+          }
+        ]
+      },
+      {
+        "id": "web-forum",
+        "url": "https://forumkampus.net/t/review-kosan-mawar-lantai-2",
+        "title": "[Ask] Review Kosan Mawar deket kampus? Katanya lt. 2 angker?",
+        "site_name": "ForumKampus",
+        "published_at": "2 bulan lalu",
+        "bookmarked": true,
+        "sections": [
+          {
+            "heading": "Anonim #412",
+            "body": "Kamar 01 sampai 08 aman banget, ibu kos baik. Cuma satu: jangan pernah ambil kamar pojok nomor 09. Murah sih, tapi tiap jam 2 pagi pasti ada yang ngetuk lemari."
+          }
+        ]
+      }
+    ]
+  },
+  "endings": [
+    {
+      "id": "ending-escape",
+      "code": "ENDING A (MOCK)",
+      "title": "Keluar Sebelum Subuh",
+      "subtitle": "True Route Prototype — Semua bukti terkumpul",
+      "tier": "true",
+      "requires_flags": ["ending_escape_triggered"],
+      "epilogue": "Kamu dan Raka bergegas meninggalkan lorong lantai 2 sambil membawa HP Naya. Tepat saat gerbang besi terbuka, lampu Kamar 09 padam seketika. Ini adalah ending prototipe untuk menguji alur data-driven Rust WASM; cerita penuh akan diisi dari story.json final divisi Cerita & Skenario."
+    }
+  ]
+}
